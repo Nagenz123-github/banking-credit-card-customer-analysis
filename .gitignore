@@ -1,0 +1,26 @@
+# Customer datasets
+data/
+*.csv
+*.xlsx
+*.zip
+
+# Power BI files
+*.pbix
+*.pbit
+*.pbip
+
+# Dashboard screenshots
+images/
+
+# Credentials and configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
